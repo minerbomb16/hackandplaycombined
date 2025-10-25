@@ -1,0 +1,9 @@
+node_modules
+build
+dist
+.git
+.vscode
+Dockerfile
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
